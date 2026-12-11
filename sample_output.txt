@@ -1,0 +1,13 @@
+========== DATA VALIDATOR ==========
+Enter Name: Sadia Kiran
+Enter Age: 19
+Enter Email: sadia@example.com
+Enter Phone (10 or 11 digits): 03001234567
+
+========== VALIDATION RESULT ==========
+Name: Valid
+Age: Valid
+Email: Valid
+Phone: Valid
+
+All data is valid!

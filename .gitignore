@@ -1,0 +1,10 @@
+# Compiled program files
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE temporary files
+*.layout
+*.depend
+*.bak
